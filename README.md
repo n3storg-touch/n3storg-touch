@@ -1,4 +1,4 @@
-# Hey, I'm Néstor Gerardo 👋
+# Hi there, I'm Néstor Gerardo 👋
 
 ### Computer Science Engineer | QA Lead & Functional Analyst | AI Enthusiast
 
