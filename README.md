@@ -1,4 +1,4 @@
-# Hi there, I'm Néstor Gerardo 👋
+# Hey, I'm Néstor Gerardo 👋
 
 ### Computer Science Engineer | QA Lead & Functional Analyst | AI Enthusiast
 
@@ -53,8 +53,6 @@ My expertise lies in translating business needs into clear functional requiremen
 - **Continuous Learning:** Deepening my skills in Context Engineering and AI-assisted test case generation.
 - **Languages:** Spanish (Native), English (B2 - Certified).
 ## 📊 GitHub Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=n3storg-touch&theme=whatsapp-dark)](https://git.io/streak-stats)
 
 - 💼 **LinkedIn:** [Néstor Gerardo](https://www.linkedin.com/in/néstor-gerardo/) 
 - 📧 **Email:** [ngerardodominguez@gmail.com](mailto:ngerardodominguez@gmail.com)
